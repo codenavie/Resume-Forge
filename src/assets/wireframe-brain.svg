@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" role="img" aria-labelledby="title desc">
+  <title id="title">Wireframe neural brain</title>
+  <desc id="desc">A cyan and violet wireframe brain over a dark transparent grid.</desc>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity=".32"/>
+      <stop offset="52%" stop-color="#7000FF" stop-opacity=".16"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stroke" x1="40" x2="380" y1="80" y2="250">
+      <stop stop-color="#00F0FF"/>
+      <stop offset=".55" stop-color="#8D4CFF"/>
+      <stop offset="1" stop-color="#7000FF"/>
+    </linearGradient>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="420" height="320" fill="none"/>
+  <ellipse cx="210" cy="160" rx="190" ry="130" fill="url(#glow)"/>
+  <g opacity=".25" stroke="#00F0FF" stroke-width="1">
+    <path d="M40 80h340M40 120h340M40 160h340M40 200h340M40 240h340"/>
+    <path d="M80 40v240M130 30v260M180 24v272M230 24v272M280 30v260M330 40v240"/>
+  </g>
+  <g fill="none" stroke="url(#stroke)" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)">
+    <path stroke-width="4" d="M116 178c-32-17-45-49-34-77 9-24 33-36 58-31 10-29 45-44 77-31 18-22 55-22 73 2 31-4 59 15 65 46 31 13 43 47 29 76-9 18-25 29-44 33-2 34-31 56-65 50-20 25-60 29-86 8-30 16-69 7-85-21-30-1-55-23-58-55z"/>
+    <path stroke-width="2.2" opacity=".9" d="M126 170c32-12 42-35 28-68M151 104c24 7 45 0 63-24M207 86c-9 31 7 55 39 72M247 158c35-11 54-35 60-72M306 87c-8 34 5 59 39 76M184 202c26-19 59-18 91 1M143 222c9-30 29-47 61-51M276 244c-6-38 12-63 56-75"/>
+    <path stroke-width="1.6" opacity=".65" d="M108 142l72 31 66-15 82 32M143 88l65 82 97-82M116 178l88-8 72 74M204 252l42-94 99 6"/>
+  </g>
+  <g fill="#00F0FF" filter="url(#softGlow)">
+    <circle cx="126" cy="170" r="4"/>
+    <circle cx="151" cy="104" r="3.5"/>
+    <circle cx="207" cy="86" r="4"/>
+    <circle cx="247" cy="158" r="4"/>
+    <circle cx="306" cy="87" r="3.5"/>
+    <circle cx="184" cy="202" r="4"/>
+    <circle cx="276" cy="244" r="4"/>
+    <circle cx="345" cy="164" r="3.5"/>
+  </g>
+</svg>
